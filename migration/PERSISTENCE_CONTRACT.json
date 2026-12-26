@@ -1,0 +1,287 @@
+{
+  "literal_store_allowlist": [
+    "apsc_daily_quiz_history_v1",
+    "apsc_daily_quiz_state_v1",
+    "apsc_mains_master_tracker_v1",
+    "apsc_mock_full_history_v1",
+    "apsc_mock_history_v1",
+    "apsc_pre_quiz_attempts_v2",
+    "apsc_study_material_ah_v1",
+    "apsc_upsc_tracker_meta_v1",
+    "sukapha_flashcard_bookmarks_v1",
+    "sukapha_flashcard_session_v1",
+    "sukapha_flashcards_v1",
+    "sukapha_prelims_order_v1",
+    "sukapha_recall_events_v1"
+  ],
+  "named_key_constants": {
+    "PRE_QUIZ_KEY": {
+      "value": "apsc_pre_quiz_attempts_v2",
+      "file": "engine/state-store.ts"
+    },
+    "STORAGE_KEY": {
+      "value": "apsc_mains_master_tracker_v1",
+      "file": "js/state.js"
+    },
+    "TRACKER_META_KEY": {
+      "value": "apsc_upsc_tracker_meta_v1",
+      "file": "js/revision-ui.js"
+    },
+    "MOCK_HISTORY_KEY": {
+      "value": "apsc_mock_history_v1",
+      "file": "js/mock-ui.js"
+    },
+    "DAILY_QUIZ_STATE_KEY": {
+      "value": "apsc_daily_quiz_state_v1",
+      "file": "js/daily-quiz-ui.js"
+    },
+    "DAILY_QUIZ_HISTORY_KEY": {
+      "value": "apsc_daily_quiz_history_v1",
+      "file": "js/daily-quiz-ui.js"
+    },
+    "MOCK_FULL_HISTORY_KEY": {
+      "value": "apsc_mock_full_history_v1",
+      "file": "js/daily-quiz-ui.js"
+    },
+    "SM_STORAGE_KEY": {
+      "value": "apsc_study_material_ah_v1",
+      "file": "js/study-material-ui.js"
+    },
+    "LEGACY_ADRE_ATTEMPT_KEY": {
+      "value": "sukapha_diag_last_attempt_v1",
+      "file": "engine/diagnostic-view-model.ts"
+    },
+    "FLASHCARD_STORAGE_KEY": {
+      "value": "sukapha_flashcards_v1",
+      "file": "engine/flashcard-view-model.ts"
+    },
+    "REVISION_TRACKER_META_KEY": {
+      "value": "apsc_upsc_tracker_meta_v1",
+      "file": "engine/revision-view-model.ts"
+    },
+    "PROGRESS_KEY": {
+      "value": "apsc_mains_master_tracker_v1",
+      "file": "engine/state-store.ts"
+    }
+  },
+  "storage_access_sites": [
+    {
+      "file": "js/diagnostic-engine.js",
+      "expression": "SukaphaStore.getItem(TESTS.adre.resultKey) || SukaphaStore.getItem('sukapha_diag_last_attempt_v1')"
+    },
+    {
+      "file": "js/diagnostic-engine.js",
+      "expression": "SukaphaStore.getItem(TESTS.apsc.resultKey)"
+    },
+    {
+      "file": "js/diagnostic-engine.js",
+      "expression": "SukaphaStore.getItem(TESTS[key].resultKey) ||"
+    },
+    {
+      "file": "js/diagnostic-engine.js",
+      "expression": "SukaphaStore.getItem('sukapha_diag_last_attempt_v1') : null)"
+    },
+    {
+      "file": "js/diagnostic-engine.js",
+      "expression": "SukaphaStore.getItem(cfg.resultKey)"
+    },
+    {
+      "file": "js/diagnostic-engine.js",
+      "expression": "SukaphaStore.setItem(cfg.resultKey+\"_baseline\",previous)"
+    },
+    {
+      "file": "js/diagnostic-engine.js",
+      "expression": "SukaphaStore.removeItem(cfg.resultKey)"
+    },
+    {
+      "file": "js/diagnostic-engine.js",
+      "expression": "SukaphaStore.removeItem(cfg.checkKey)"
+    },
+    {
+      "file": "js/diagnostic-engine.js",
+      "expression": "SukaphaStore.removeItem('sukapha_diag_last_attempt_v1')"
+    },
+    {
+      "file": "js/diagnostic-engine.js",
+      "expression": "SukaphaStore.removeItem('sukapha_diag_blueprint_checks_v1')"
+    },
+    {
+      "file": "js/diagnostic-engine.js",
+      "expression": "SukaphaStore.setItem(TESTS[activeTestKey].resultKey, JSON.stringify(attempt))"
+    },
+    {
+      "file": "js/diagnostic-engine.js",
+      "expression": "SukaphaStore.getItem(TESTS[activeTestKey].resultKey+\"_baseline\")||\"null\")"
+    },
+    {
+      "file": "js/revision-ui-functions.js",
+      "expression": "SukaphaStore.getItem(TRACKER_META_KEY)"
+    },
+    {
+      "file": "js/revision-ui-functions.js",
+      "expression": "safeSetStorage(TRACKER_META_KEY, JSON.stringify(trackerMeta))"
+    },
+    {
+      "file": "js/polity-recall.js",
+      "expression": "SukaphaStore.getItem(POLITY_RECALL_STATE_KEY) || \"{}\") || {}"
+    },
+    {
+      "file": "js/polity-recall.js",
+      "expression": "SukaphaStore.setItem(POLITY_RECALL_STATE_KEY, JSON.stringify(st))"
+    },
+    {
+      "file": "js/flashcard-scheduler.js",
+      "expression": "SukaphaStore.getItem(STORAGE_KEY)"
+    },
+    {
+      "file": "js/flashcard-scheduler.js",
+      "expression": "SukaphaStore.setItem(STORAGE_KEY, JSON.stringify(store))"
+    },
+    {
+      "file": "js/store.js",
+      "expression": "localStorage.getItem(key)"
+    },
+    {
+      "file": "js/store.js",
+      "expression": "localStorage.setItem(key,value)"
+    },
+    {
+      "file": "js/store.js",
+      "expression": "localStorage.removeItem(key)"
+    },
+    {
+      "file": "js/sukapha-recall.js",
+      "expression": "SukaphaStore.getItem(ECONOMY_RECALL_STATE_KEY) || \"{}\") || {}"
+    },
+    {
+      "file": "js/sukapha-recall.js",
+      "expression": "SukaphaStore.setItem(ECONOMY_RECALL_STATE_KEY, JSON.stringify(st))"
+    },
+    {
+      "file": "js/geography-recall.js",
+      "expression": "SukaphaStore.getItem(GEOGRAPHY_RECALL_STATE_KEY) || \"{}\") || {}"
+    },
+    {
+      "file": "js/geography-recall.js",
+      "expression": "SukaphaStore.setItem(GEOGRAPHY_RECALL_STATE_KEY, JSON.stringify(st))"
+    },
+    {
+      "file": "js/state.js",
+      "expression": "SukaphaStore.getItem(PRE_QUIZ_KEY)"
+    },
+    {
+      "file": "js/study-material-ui-functions.js",
+      "expression": "SukaphaStore.getItem(SM_STORAGE_KEY)"
+    },
+    {
+      "file": "js/study-material-ui-functions.js",
+      "expression": "SukaphaStore.setItem(SM_STORAGE_KEY, JSON.stringify(smProgress))"
+    },
+    {
+      "file": "js/mains-ui.js",
+      "expression": "SukaphaStore.getItem(PRE_QUIZ_KEY) || \"{}\")"
+    },
+    {
+      "file": "js/mains-ui.js",
+      "expression": "safeSetStorage(PRE_QUIZ_KEY, JSON.stringify(parsed.__prelimsQuizAttempts))"
+    },
+    {
+      "file": "js/state-functions.js",
+      "expression": "SukaphaStore.getItem(STORAGE_KEY)"
+    },
+    {
+      "file": "js/state-functions.js",
+      "expression": "SukaphaStore.setItem(STORAGE_KEY, JSON.stringify(state))"
+    },
+    {
+      "file": "js/daily-quiz-ui-functions.js",
+      "expression": "safeSetStorage(key, value) {"
+    },
+    {
+      "file": "js/daily-quiz-ui-functions.js",
+      "expression": "SukaphaStore.setItem(key, value)"
+    },
+    {
+      "file": "js/daily-quiz-ui-functions.js",
+      "expression": "SukaphaStore.getItem(MOCK_FULL_HISTORY_KEY)"
+    },
+    {
+      "file": "js/daily-quiz-ui-functions.js",
+      "expression": "safeSetStorage(MOCK_FULL_HISTORY_KEY, JSON.stringify(list))"
+    },
+    {
+      "file": "js/daily-quiz-ui-functions.js",
+      "expression": "SukaphaStore.getItem(DAILY_QUIZ_STATE_KEY)"
+    },
+    {
+      "file": "js/daily-quiz-ui-functions.js",
+      "expression": "safeSetStorage(DAILY_QUIZ_STATE_KEY, JSON.stringify(obj))"
+    },
+    {
+      "file": "js/daily-quiz-ui-functions.js",
+      "expression": "SukaphaStore.getItem(DAILY_QUIZ_HISTORY_KEY)"
+    },
+    {
+      "file": "js/daily-quiz-ui-functions.js",
+      "expression": "safeSetStorage(DAILY_QUIZ_HISTORY_KEY, JSON.stringify(obj))"
+    },
+    {
+      "file": "js/diagnostic-plan.js",
+      "expression": "SukaphaStore.getItem(base)||'{}')||{}"
+    },
+    {
+      "file": "js/diagnostic-plan.js",
+      "expression": "SukaphaStore.setItem(base,JSON.stringify(checks))"
+    },
+    {
+      "file": "js/diagnostic-plan.js",
+      "expression": "SukaphaStore.getItem(base+':day7')||'null')"
+    },
+    {
+      "file": "js/diagnostic-plan.js",
+      "expression": "SukaphaStore.setItem(base+':day7',JSON.stringify(result))"
+    },
+    {
+      "file": "js/subject-recall.js",
+      "expression": "SukaphaStore.getItem(storageKey) || \"{}\")"
+    },
+    {
+      "file": "js/subject-recall.js",
+      "expression": "SukaphaStore.setItem(storageKey, JSON.stringify(st))"
+    },
+    {
+      "file": "js/recycle.js",
+      "expression": "SukaphaStore.getItem(KEY)||\"{}\")"
+    },
+    {
+      "file": "js/recycle.js",
+      "expression": "SukaphaStore.setItem(KEY,JSON.stringify(s))"
+    },
+    {
+      "file": "js/recycle.js",
+      "expression": "SukaphaStore.setItem(KEY,JSON.stringify(s))"
+    },
+    {
+      "file": "js/mock-ui-functions.js",
+      "expression": "SukaphaStore.getItem(MOCK_HISTORY_KEY)"
+    },
+    {
+      "file": "js/mock-ui-functions.js",
+      "expression": "safeSetStorage(MOCK_HISTORY_KEY, JSON.stringify(list))"
+    },
+    {
+      "file": "js/revision-bank-ui-functions.js",
+      "expression": "SukaphaStore.removeItem(PRE_QUIZ_KEY)"
+    },
+    {
+      "file": "js/prelims-ui-functions.js",
+      "expression": "SukaphaStore.setItem(PRE_QUIZ_KEY, JSON.stringify(preQuizAttempts))"
+    }
+  ],
+  "dynamic_allowlist_patterns": [
+    "/^sukapha_diag_(?:last_attempt_v1|blueprint_checks_v1)(?:_(?:adre|apsc))?(?:_baseline)?$/.test(k)",
+    "/^sukapha_diag_plan_v2_(?:adre|apsc)_[a-zA-Z0-9_.:+-]+$/.test(k)"
+  ],
+  "subject_registry_storage_keys": [],
+  "warning": "Static inventory; runtime computed keys and persisted value shapes not yet fully verified. No storage writes performed."
+}

@@ -1,0 +1,59 @@
+{
+  "questionSources": [
+    [
+      {
+        "id": "SYNTH_MATH_001",
+        "stem": "Synthetic addition example",
+        "answer": "A"
+      },
+      {
+        "id": "SYNTH_MATH_002",
+        "stem": "Synthetic subtraction example",
+        "answer": "B"
+      }
+    ],
+    [
+      {
+        "id": "SYNTH_GK_001",
+        "stem": "Synthetic general knowledge example",
+        "answer": "C"
+      }
+    ]
+  ],
+  "paperIndex": {
+    "papers": [
+      {
+        "paperId": "SYNTH_PAPER_A",
+        "path": "fixtures/synthetic-paper-a.json"
+      },
+      {
+        "paperId": "SYNTH_PAPER_B",
+        "path": "fixtures/synthetic-paper-b.json"
+      }
+    ]
+  },
+  "paperManifests": [
+    {
+      "paperId": "SYNTH_PAPER_A",
+      "questions": [
+        {
+          "position": 1,
+          "questionId": "SYNTH_MATH_002"
+        },
+        {
+          "position": 2,
+          "questionId": "SYNTH_GK_001"
+        }
+      ]
+    },
+    {
+      "paperId": "SYNTH_PAPER_B",
+      "questions": [
+        {
+          "position": 1,
+          "questionId": "SYNTH_MATH_001"
+        }
+      ]
+    }
+  ]
+}

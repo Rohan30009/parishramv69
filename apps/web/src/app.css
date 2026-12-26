@@ -1,0 +1,27 @@
+@config "../../../tailwind.new-app.config.cjs";
+@import "../../../css/fonts.css";
+@import "@fontsource/noto-serif-bengali/bengali-500.css";
+@import "@fontsource/noto-serif-bengali/bengali-600.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-page font-sans text-ink antialiased; }
+  h1:focus { outline: none; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-brand-bright; }
+}
+/* The turn of a flashcard: short, and off when the student asks for less motion. */
+.fc-face { animation: fc-turn 180ms ease-out; }
+@keyframes fc-turn { from { opacity: .3; transform: scaleX(.96); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* The five states of a question in the sectional test. Shape differs as well as colour. */
+.cbt-cell, .cbt-key { display: inline-grid; place-items: center; position: relative; border: 2px solid #7d8d8a; background: #fff; color: #0d1f1c; font-variant-numeric: tabular-nums; font-weight: 600; }
+.cbt-cell { width: 100%; height: 44px; border-radius: 6px; font-size: 14px; }
+.cbt-key { width: 26px; height: 24px; flex: none; border-radius: 5px; font-size: 11px; }
+.cbt-unanswered { border-color: #a3341f; background: #a3341f; color: #fff; border-radius: 6px 6px 16px 16px; }
+.cbt-answered { border-color: #146c43; background: #146c43; color: #fff; border-radius: 16px 16px 6px 6px; }
+.cbt-marked { border-color: #5b3f99; background: #5b3f99; color: #fff; border-radius: 999px; }
+.cbt-answeredMarked { border-color: #5b3f99; background: #5b3f99; color: #fff; border-radius: 999px; }
+.cbt-answeredMarked::after { content: ''; position: absolute; right: -2px; bottom: -2px; width: 11px; height: 11px; border-radius: 999px; background: #22c55e; border: 2px solid #fff; }

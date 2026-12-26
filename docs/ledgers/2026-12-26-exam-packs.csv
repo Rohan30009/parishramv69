@@ -1,0 +1,541 @@
+pack,paper,question_number,id,answer_status,topic,competency_id
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,1,SBI_PO_PRE_2025_03_08_S1_Q001,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,2,SBI_PO_PRE_2025_03_08_S1_Q002,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,3,SBI_PO_PRE_2025_03_08_S1_Q003,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,4,SBI_PO_PRE_2025_03_08_S1_Q004,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,5,SBI_PO_PRE_2025_03_08_S1_Q005,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,6,SBI_PO_PRE_2025_03_08_S1_Q006,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,7,SBI_PO_PRE_2025_03_08_S1_Q007,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,8,SBI_PO_PRE_2025_03_08_S1_Q008,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,9,SBI_PO_PRE_2025_03_08_S1_Q009,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,10,SBI_PO_PRE_2025_03_08_S1_Q010,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,11,SBI_PO_PRE_2025_03_08_S1_Q011,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,12,SBI_PO_PRE_2025_03_08_S1_Q012,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,13,SBI_PO_PRE_2025_03_08_S1_Q013,provisional,"Statement and inference",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,14,SBI_PO_PRE_2025_03_08_S1_Q014,provisional,"Statement and inference",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,15,SBI_PO_PRE_2025_03_08_S1_Q015,provisional,"Statement and inference",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,16,SBI_PO_PRE_2025_03_08_S1_Q016,unresolved,"Vocabulary in context",ENG-C0005
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,17,SBI_PO_PRE_2025_03_08_S1_Q017,provisional,"Statement and inference",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,18,SBI_PO_PRE_2025_03_08_S1_Q018,provisional,"Statement and inference",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,19,SBI_PO_PRE_2025_03_08_S1_Q019,provisional,"Vocabulary in context",ENG-C0005
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,20,SBI_PO_PRE_2025_03_08_S1_Q020,provisional,"Statement and inference",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,21,SBI_PO_PRE_2025_03_08_S1_Q021,provisional,"Vocabulary in context",ENG-C0005
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,22,SBI_PO_PRE_2025_03_08_S1_Q022,provisional,"Word rearrangement",unresolved
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,23,SBI_PO_PRE_2025_03_08_S1_Q023,provisional,"Word rearrangement",unresolved
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,24,SBI_PO_PRE_2025_03_08_S1_Q024,provisional,"Word rearrangement",unresolved
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,25,SBI_PO_PRE_2025_03_08_S1_Q025,provisional,"Word rearrangement",unresolved
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,26,SBI_PO_PRE_2025_03_08_S1_Q026,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,27,SBI_PO_PRE_2025_03_08_S1_Q027,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,28,SBI_PO_PRE_2025_03_08_S1_Q028,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,29,SBI_PO_PRE_2025_03_08_S1_Q029,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,30,SBI_PO_PRE_2025_03_08_S1_Q030,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,31,SBI_PO_PRE_2025_03_08_S1_Q031,provisional,"Sentence connectors",ENG-C0075
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,32,SBI_PO_PRE_2025_03_08_S1_Q032,provisional,"Sentence connectors",ENG-C0075
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,33,SBI_PO_PRE_2025_03_08_S1_Q033,provisional,"Cloze passage",ENG-C0009
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,34,SBI_PO_PRE_2025_03_08_S1_Q034,provisional,"Cloze passage",ENG-C0009
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,35,SBI_PO_PRE_2025_03_08_S1_Q035,unresolved,"Cloze passage",ENG-C0009
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,36,SBI_PO_PRE_2025_03_08_S1_Q036,provisional,"Cloze passage",ENG-C0009
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,37,SBI_PO_PRE_2025_03_08_S1_Q037,provisional,"Cloze passage",ENG-C0009
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,38,SBI_PO_PRE_2025_03_08_S1_Q038,provisional,"Cloze passage",ENG-C0009
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,39,SBI_PO_PRE_2025_03_08_S1_Q039,provisional,"Phrase replacement",ENG-C0038
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,40,SBI_PO_PRE_2025_03_08_S1_Q040,provisional,"Phrase replacement",ENG-C0038
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,41,SBI_PO_PRE_2025_03_08_S1_Q041,provisional,"Tabular ratios and percentages",DILR-C0107
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,42,SBI_PO_PRE_2025_03_08_S1_Q042,provisional,"Tabular ratios and percentages",DILR-C0107
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,43,SBI_PO_PRE_2025_03_08_S1_Q043,provisional,"Tabular ratios and percentages",DILR-C0107
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,44,SBI_PO_PRE_2025_03_08_S1_Q044,provisional,"Tabular ratios and percentages",DILR-C0107
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,45,SBI_PO_PRE_2025_03_08_S1_Q045,provisional,"Tabular ratios and percentages",DILR-C0107
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,46,SBI_PO_PRE_2025_03_08_S1_Q046,provisional,"Bar and pie chart integration",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,47,SBI_PO_PRE_2025_03_08_S1_Q047,provisional,"Bar and pie chart integration",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,48,SBI_PO_PRE_2025_03_08_S1_Q048,provisional,"Bar and pie chart integration",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,49,SBI_PO_PRE_2025_03_08_S1_Q049,provisional,"Bar and pie chart integration",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,50,SBI_PO_PRE_2025_03_08_S1_Q050,provisional,"Bar and pie chart integration",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,51,SBI_PO_PRE_2025_03_08_S1_Q051,provisional,"Partnership",MATH-C0019
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,52,SBI_PO_PRE_2025_03_08_S1_Q052,provisional,"Averages",MATH-C0088
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,53,SBI_PO_PRE_2025_03_08_S1_Q053,unresolved,"Simple interest",MATH-C0030
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,54,SBI_PO_PRE_2025_03_08_S1_Q054,provisional,"Boats and streams",MATH-C0025
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,55,SBI_PO_PRE_2025_03_08_S1_Q055,provisional,"Mixtures and ratios",MATH-C0019
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,56,SBI_PO_PRE_2025_03_08_S1_Q056,provisional,"Age problems",MATH-C0038
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,57,SBI_PO_PRE_2025_03_08_S1_Q057,provisional,"Profit, loss and discount",MATH-C0032
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,58,SBI_PO_PRE_2025_03_08_S1_Q058,provisional,"Simple and compound interest",MATH-C0031
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,59,SBI_PO_PRE_2025_03_08_S1_Q059,unresolved,"Wrong-number series",DILR-C0009
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,60,SBI_PO_PRE_2025_03_08_S1_Q060,provisional,"Wrong-number series",DILR-C0009
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,61,SBI_PO_PRE_2025_03_08_S1_Q061,provisional,"Venn diagram counts",DILR-C0115
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,62,SBI_PO_PRE_2025_03_08_S1_Q062,provisional,"Venn diagram counts",DILR-C0115
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,63,SBI_PO_PRE_2025_03_08_S1_Q063,provisional,"Venn diagram counts",DILR-C0115
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,64,SBI_PO_PRE_2025_03_08_S1_Q064,provisional,"Venn diagram counts",DILR-C0115
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,65,SBI_PO_PRE_2025_03_08_S1_Q065,provisional,"Venn diagram counts",DILR-C0115
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,66,SBI_PO_PRE_2025_03_08_S1_Q066,provisional,"Consecutive integers",MATH-C0038
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,67,SBI_PO_PRE_2025_03_08_S1_Q067,provisional,"Area of plane figures",MATH-C0079
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,68,SBI_PO_PRE_2025_03_08_S1_Q068,provisional,"Age problems",MATH-C0038
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,69,SBI_PO_PRE_2025_03_08_S1_Q069,provisional,"Income, expenditure and savings",DILR-C0104
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,70,SBI_PO_PRE_2025_03_08_S1_Q070,provisional,"Age problems",DILR-C0104
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,71,SBI_PO_PRE_2025_03_08_S1_Q071,provisional,"Syllogism and possibility",DILR-C0026
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,72,SBI_PO_PRE_2025_03_08_S1_Q072,provisional,"Syllogism and possibility",DILR-C0026
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,73,SBI_PO_PRE_2025_03_08_S1_Q073,provisional,"Syllogism and possibility",DILR-C0026
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,74,SBI_PO_PRE_2025_03_08_S1_Q074,provisional,"Alphabetical analogy",DILR-C0002
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,75,SBI_PO_PRE_2025_03_08_S1_Q075,provisional,"Digit pair counting",unresolved
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,76,SBI_PO_PRE_2025_03_08_S1_Q076,provisional,"Designation hierarchy",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,77,SBI_PO_PRE_2025_03_08_S1_Q077,provisional,"Designation hierarchy",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,78,SBI_PO_PRE_2025_03_08_S1_Q078,provisional,"Designation hierarchy",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,79,SBI_PO_PRE_2025_03_08_S1_Q079,provisional,"Designation hierarchy",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,80,SBI_PO_PRE_2025_03_08_S1_Q080,provisional,"Designation hierarchy",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,81,SBI_PO_PRE_2025_03_08_S1_Q081,provisional,"Parallel seating arrangement",DILR-C0061
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,82,SBI_PO_PRE_2025_03_08_S1_Q082,provisional,"Parallel seating arrangement",DILR-C0061
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,83,SBI_PO_PRE_2025_03_08_S1_Q083,provisional,"Parallel seating arrangement",DILR-C0061
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,84,SBI_PO_PRE_2025_03_08_S1_Q084,provisional,"Parallel seating arrangement",DILR-C0061
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,85,SBI_PO_PRE_2025_03_08_S1_Q085,provisional,"Parallel seating arrangement",DILR-C0061
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,86,SBI_PO_PRE_2025_03_08_S1_Q086,provisional,"Box stacking",DILR-C0066
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,87,SBI_PO_PRE_2025_03_08_S1_Q087,provisional,"Box stacking",DILR-C0066
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,88,SBI_PO_PRE_2025_03_08_S1_Q088,provisional,"Box stacking",DILR-C0066
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,89,SBI_PO_PRE_2025_03_08_S1_Q089,provisional,"Box stacking",DILR-C0066
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,90,SBI_PO_PRE_2025_03_08_S1_Q090,provisional,"Box stacking",DILR-C0066
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,91,SBI_PO_PRE_2025_03_08_S1_Q091,provisional,"Grouping and color assignment",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,92,SBI_PO_PRE_2025_03_08_S1_Q092,provisional,"Grouping and color assignment",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,93,SBI_PO_PRE_2025_03_08_S1_Q093,provisional,"Grouping and color assignment",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,94,SBI_PO_PRE_2025_03_08_S1_Q094,provisional,"Grouping and color assignment",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,95,SBI_PO_PRE_2025_03_08_S1_Q095,provisional,"Grouping and color assignment",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,96,SBI_PO_PRE_2025_03_08_S1_Q096,provisional,"Floor and color arrangement",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,97,SBI_PO_PRE_2025_03_08_S1_Q097,provisional,"Floor and color arrangement",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,98,SBI_PO_PRE_2025_03_08_S1_Q098,provisional,"Floor and color arrangement",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,99,SBI_PO_PRE_2025_03_08_S1_Q099,provisional,"Floor and color arrangement",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2025_03_08_S1,100,SBI_PO_PRE_2025_03_08_S1_Q100,provisional,"Floor and color arrangement",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,1,SBI_PO_PRE_2026_08_01_S1_Q001,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,2,SBI_PO_PRE_2026_08_01_S1_Q002,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,3,SBI_PO_PRE_2026_08_01_S1_Q003,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,4,SBI_PO_PRE_2026_08_01_S1_Q004,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,5,SBI_PO_PRE_2026_08_01_S1_Q005,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,6,SBI_PO_PRE_2026_08_01_S1_Q006,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,7,SBI_PO_PRE_2026_08_01_S1_Q007,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,8,SBI_PO_PRE_2026_08_01_S1_Q008,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,9,SBI_PO_PRE_2026_08_01_S1_Q009,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,10,SBI_PO_PRE_2026_08_01_S1_Q010,provisional,"Error spotting",ENG-C0035
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,11,SBI_PO_PRE_2026_08_01_S1_Q011,provisional,"Sentence sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,12,SBI_PO_PRE_2026_08_01_S1_Q012,provisional,"Sentence sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,13,SBI_PO_PRE_2026_08_01_S1_Q013,provisional,"Sentence sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,14,SBI_PO_PRE_2026_08_01_S1_Q014,provisional,"Inference and factual statements",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,15,SBI_PO_PRE_2026_08_01_S1_Q015,provisional,"Inference and factual statements",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,16,SBI_PO_PRE_2026_08_01_S1_Q016,provisional,"Inference and factual statements",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,17,SBI_PO_PRE_2026_08_01_S1_Q017,provisional,"Inference and factual statements",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,18,SBI_PO_PRE_2026_08_01_S1_Q018,provisional,"Inference and factual statements",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,19,SBI_PO_PRE_2026_08_01_S1_Q019,provisional,"Inference and factual statements",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,20,SBI_PO_PRE_2026_08_01_S1_Q020,provisional,"Vocabulary and contextual fill",ENG-C0005
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,21,SBI_PO_PRE_2026_08_01_S1_Q021,provisional,"Vocabulary and contextual fill",ENG-C0005
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,22,SBI_PO_PRE_2026_08_01_S1_Q022,provisional,"Vocabulary and contextual fill",ENG-C0005
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,23,SBI_PO_PRE_2026_08_01_S1_Q023,provisional,"Vocabulary and contextual fill",ENG-C0005
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,24,SBI_PO_PRE_2026_08_01_S1_Q024,provisional,"Word rearrangement",unresolved
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,25,SBI_PO_PRE_2026_08_01_S1_Q025,provisional,"Word rearrangement",unresolved
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,26,SBI_PO_PRE_2026_08_01_S1_Q026,provisional,"Word rearrangement",unresolved
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,27,SBI_PO_PRE_2026_08_01_S1_Q027,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,28,SBI_PO_PRE_2026_08_01_S1_Q028,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,29,SBI_PO_PRE_2026_08_01_S1_Q029,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,30,SBI_PO_PRE_2026_08_01_S1_Q030,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,31,SBI_PO_PRE_2026_08_01_S1_Q031,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,32,SBI_PO_PRE_2026_08_01_S1_Q032,provisional,"Phrasal verb usage",ENG-C0052
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,33,SBI_PO_PRE_2026_08_01_S1_Q033,provisional,"Phrasal verb usage",ENG-C0052
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,34,SBI_PO_PRE_2026_08_01_S1_Q034,provisional,"Phrasal verb usage",ENG-C0052
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,35,SBI_PO_PRE_2026_08_01_S1_Q035,provisional,"Cloze passage: connectors",ENG-C0010
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,36,SBI_PO_PRE_2026_08_01_S1_Q036,provisional,"Cloze passage: connectors",ENG-C0010
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,37,SBI_PO_PRE_2026_08_01_S1_Q037,provisional,"Cloze passage: connectors",ENG-C0010
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,38,SBI_PO_PRE_2026_08_01_S1_Q038,provisional,"Cloze passage: connectors",ENG-C0010
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,39,SBI_PO_PRE_2026_08_01_S1_Q039,provisional,"Cloze passage: connectors",ENG-C0010
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,40,SBI_PO_PRE_2026_08_01_S1_Q040,unresolved,"Cloze passage: connectors",ENG-C0010
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,41,SBI_PO_PRE_2026_08_01_S1_Q041,provisional,"Successive percentages",MATH-C0029
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,42,SBI_PO_PRE_2026_08_01_S1_Q042,provisional,"Rectangle and equilateral triangle",MATH-C0076
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,43,SBI_PO_PRE_2026_08_01_S1_Q043,provisional,"Profit and discount",MATH-C0032
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,44,SBI_PO_PRE_2026_08_01_S1_Q044,provisional,"Mixtures",MATH-C0019
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,45,SBI_PO_PRE_2026_08_01_S1_Q045,provisional,"Partnership",MATH-C0019
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,46,SBI_PO_PRE_2026_08_01_S1_Q046,provisional,"Time and work",MATH-C0026
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,47,SBI_PO_PRE_2026_08_01_S1_Q047,provisional,"Time, speed and distance",MATH-C0024
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,48,SBI_PO_PRE_2026_08_01_S1_Q048,provisional,"Successive percentages",MATH-C0029
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,49,SBI_PO_PRE_2026_08_01_S1_Q049,provisional,"Boats and streams",MATH-C0025
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,50,SBI_PO_PRE_2026_08_01_S1_Q050,provisional,"Age problems",MATH-C0038
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,51,SBI_PO_PRE_2026_08_01_S1_Q051,provisional,"Quadratic equation comparison",MATH-C0045
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,52,SBI_PO_PRE_2026_08_01_S1_Q052,provisional,"Quadratic equation comparison",MATH-C0045
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,53,SBI_PO_PRE_2026_08_01_S1_Q053,provisional,"Quadratic equation comparison",MATH-C0045
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,54,SBI_PO_PRE_2026_08_01_S1_Q054,provisional,"Quadratic equation comparison",MATH-C0045
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,55,SBI_PO_PRE_2026_08_01_S1_Q055,provisional,"Bar chart and ratio table",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,56,SBI_PO_PRE_2026_08_01_S1_Q056,provisional,"Bar chart and ratio table",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,57,SBI_PO_PRE_2026_08_01_S1_Q057,provisional,"Bar chart and ratio table",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,58,SBI_PO_PRE_2026_08_01_S1_Q058,provisional,"Bar chart and ratio table",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,59,SBI_PO_PRE_2026_08_01_S1_Q059,provisional,"Bar chart and ratio table",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,60,SBI_PO_PRE_2026_08_01_S1_Q060,provisional,"Bar chart and ratio table",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,61,SBI_PO_PRE_2026_08_01_S1_Q061,provisional,"Percentage table",DILR-C0107
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,62,SBI_PO_PRE_2026_08_01_S1_Q062,provisional,"Percentage table",DILR-C0107
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,63,SBI_PO_PRE_2026_08_01_S1_Q063,provisional,"Percentage table",DILR-C0107
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,64,SBI_PO_PRE_2026_08_01_S1_Q064,provisional,"Percentage table",DILR-C0107
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,65,SBI_PO_PRE_2026_08_01_S1_Q065,provisional,"Percentage table",DILR-C0107
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,66,SBI_PO_PRE_2026_08_01_S1_Q066,provisional,"Caselet: proportions and percentages",DILR-C0113
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,67,SBI_PO_PRE_2026_08_01_S1_Q067,provisional,"Caselet: proportions and percentages",DILR-C0113
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,68,SBI_PO_PRE_2026_08_01_S1_Q068,provisional,"Caselet: proportions and percentages",DILR-C0113
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,69,SBI_PO_PRE_2026_08_01_S1_Q069,provisional,"Caselet: proportions and percentages",DILR-C0113
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,70,SBI_PO_PRE_2026_08_01_S1_Q070,provisional,"Caselet: proportions and percentages",DILR-C0113
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,71,SBI_PO_PRE_2026_08_01_S1_Q071,provisional,"Designation and attribute assignment",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,72,SBI_PO_PRE_2026_08_01_S1_Q072,provisional,"Designation and attribute assignment",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,73,SBI_PO_PRE_2026_08_01_S1_Q073,provisional,"Designation and attribute assignment",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,74,SBI_PO_PRE_2026_08_01_S1_Q074,provisional,"Designation and attribute assignment",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,75,SBI_PO_PRE_2026_08_01_S1_Q075,provisional,"Designation and attribute assignment",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,76,SBI_PO_PRE_2026_08_01_S1_Q076,provisional,"Alphabetical pair counting",DILR-C0018
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,77,SBI_PO_PRE_2026_08_01_S1_Q077,provisional,"Floor-flat and city assignment",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,78,SBI_PO_PRE_2026_08_01_S1_Q078,provisional,"Floor-flat and city assignment",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,79,SBI_PO_PRE_2026_08_01_S1_Q079,provisional,"Floor-flat and city assignment",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,80,SBI_PO_PRE_2026_08_01_S1_Q080,provisional,"Floor-flat and city assignment",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,81,SBI_PO_PRE_2026_08_01_S1_Q081,provisional,"Floor-flat and city assignment",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,82,SBI_PO_PRE_2026_08_01_S1_Q082,provisional,"Mixed-direction circular seating",DILR-C0062
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,83,SBI_PO_PRE_2026_08_01_S1_Q083,provisional,"Mixed-direction circular seating",DILR-C0062
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,84,SBI_PO_PRE_2026_08_01_S1_Q084,provisional,"Mixed-direction circular seating",DILR-C0062
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,85,SBI_PO_PRE_2026_08_01_S1_Q085,provisional,"Mixed-direction circular seating",DILR-C0062
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,86,SBI_PO_PRE_2026_08_01_S1_Q086,provisional,"Mixed-direction circular seating",DILR-C0062
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,87,SBI_PO_PRE_2026_08_01_S1_Q087,provisional,"Letter transformation",DILR-C0018
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,88,SBI_PO_PRE_2026_08_01_S1_Q088,provisional,"City grouping",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,89,SBI_PO_PRE_2026_08_01_S1_Q089,provisional,"City grouping",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,90,SBI_PO_PRE_2026_08_01_S1_Q090,provisional,"City grouping",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,91,SBI_PO_PRE_2026_08_01_S1_Q091,provisional,"City grouping",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,92,SBI_PO_PRE_2026_08_01_S1_Q092,provisional,"City grouping",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,93,SBI_PO_PRE_2026_08_01_S1_Q093,provisional,"Comparative ordering",DILR-C0069
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,94,SBI_PO_PRE_2026_08_01_S1_Q094,provisional,"Comparative ordering",DILR-C0069
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,95,SBI_PO_PRE_2026_08_01_S1_Q095,provisional,"Comparative ordering",DILR-C0069
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,96,SBI_PO_PRE_2026_08_01_S1_Q096,provisional,"Month-based scheduling",DILR-C0067
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,97,SBI_PO_PRE_2026_08_01_S1_Q097,provisional,"Month-based scheduling",DILR-C0067
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,98,SBI_PO_PRE_2026_08_01_S1_Q098,provisional,"Month-based scheduling",DILR-C0067
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,99,SBI_PO_PRE_2026_08_01_S1_Q099,provisional,"Month-based scheduling",DILR-C0067
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S1,100,SBI_PO_PRE_2026_08_01_S1_Q100,provisional,"Month-based scheduling",DILR-C0067
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,1,SBI_PO_PRE_2026_08_01_S2_Q001,provisional,"Sentence error identification",ENG-C0037
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,2,SBI_PO_PRE_2026_08_01_S2_Q002,provisional,"Sentence error identification",ENG-C0037
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,3,SBI_PO_PRE_2026_08_01_S2_Q003,provisional,"Sentence error identification",ENG-C0037
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,4,SBI_PO_PRE_2026_08_01_S2_Q004,provisional,"Sentence error identification",ENG-C0037
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,5,SBI_PO_PRE_2026_08_01_S2_Q005,provisional,"Sentence sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,6,SBI_PO_PRE_2026_08_01_S2_Q006,provisional,"Sentence sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,7,SBI_PO_PRE_2026_08_01_S2_Q007,provisional,"Sentence sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,8,SBI_PO_PRE_2026_08_01_S2_Q008,provisional,"Word rearrangement",unresolved
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,9,SBI_PO_PRE_2026_08_01_S2_Q009,provisional,"Word rearrangement",unresolved
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,10,SBI_PO_PRE_2026_08_01_S2_Q010,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,11,SBI_PO_PRE_2026_08_01_S2_Q011,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,12,SBI_PO_PRE_2026_08_01_S2_Q012,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,13,SBI_PO_PRE_2026_08_01_S2_Q013,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,14,SBI_PO_PRE_2026_08_01_S2_Q014,provisional,"Paragraph sequencing",ENG-C0014
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,15,SBI_PO_PRE_2026_08_01_S2_Q015,provisional,"Phrasal verb usage",ENG-C0052
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,16,SBI_PO_PRE_2026_08_01_S2_Q016,review,"Sentence connectors",ENG-C0075
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,17,SBI_PO_PRE_2026_08_01_S2_Q017,provisional,"Sentence connectors",ENG-C0075
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,18,SBI_PO_PRE_2026_08_01_S2_Q018,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,19,SBI_PO_PRE_2026_08_01_S2_Q019,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,20,SBI_PO_PRE_2026_08_01_S2_Q020,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,21,SBI_PO_PRE_2026_08_01_S2_Q021,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,22,SBI_PO_PRE_2026_08_01_S2_Q022,provisional,"Double fillers",ENG-C0043
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,23,SBI_PO_PRE_2026_08_01_S2_Q023,provisional,"Cloze passage",ENG-C0009
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,24,SBI_PO_PRE_2026_08_01_S2_Q024,provisional,"Cloze passage",ENG-C0009
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,25,SBI_PO_PRE_2026_08_01_S2_Q025,provisional,"Cloze passage",ENG-C0009
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,26,SBI_PO_PRE_2026_08_01_S2_Q026,provisional,"Cloze passage",ENG-C0009
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,27,SBI_PO_PRE_2026_08_01_S2_Q027,provisional,"Cloze passage",ENG-C0009
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,28,SBI_PO_PRE_2026_08_01_S2_Q028,provisional,"Cloze passage",ENG-C0009
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,29,SBI_PO_PRE_2026_08_01_S2_Q029,review,"Phrase replacement",ENG-C0038
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,30,SBI_PO_PRE_2026_08_01_S2_Q030,review,"Phrase replacement",ENG-C0038
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,31,SBI_PO_PRE_2026_08_01_S2_Q031,provisional,"Inference and factual statements",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,32,SBI_PO_PRE_2026_08_01_S2_Q032,provisional,"Inference and factual statements",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,33,SBI_PO_PRE_2026_08_01_S2_Q033,provisional,"Inference and factual statements",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,34,SBI_PO_PRE_2026_08_01_S2_Q034,provisional,"Inference and factual statements",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,35,SBI_PO_PRE_2026_08_01_S2_Q035,provisional,"Inference and factual statements",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,36,SBI_PO_PRE_2026_08_01_S2_Q036,provisional,"Inference and factual statements",ENG-C0003
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,37,SBI_PO_PRE_2026_08_01_S2_Q037,provisional,"Vocabulary in context",ENG-C0005
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,38,SBI_PO_PRE_2026_08_01_S2_Q038,provisional,"Vocabulary in context",ENG-C0005
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,39,SBI_PO_PRE_2026_08_01_S2_Q039,provisional,"Vocabulary in context",ENG-C0005
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,40,SBI_PO_PRE_2026_08_01_S2_Q040,provisional,"Vocabulary in context",ENG-C0005
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,41,SBI_PO_PRE_2026_08_01_S2_Q041,provisional,"Boats and streams",MATH-C0025
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,42,SBI_PO_PRE_2026_08_01_S2_Q042,provisional,"Partnership",MATH-C0019
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,43,SBI_PO_PRE_2026_08_01_S2_Q043,provisional,"Successive percentages",MATH-C0029
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,44,SBI_PO_PRE_2026_08_01_S2_Q044,provisional,"Simple and compound interest",MATH-C0031
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,45,SBI_PO_PRE_2026_08_01_S2_Q045,provisional,"Cylinder volume",MATH-C0083
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,46,SBI_PO_PRE_2026_08_01_S2_Q046,provisional,"Profit, loss and discount",MATH-C0032
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,47,SBI_PO_PRE_2026_08_01_S2_Q047,provisional,"Mixture replacement",MATH-C0019
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,48,SBI_PO_PRE_2026_08_01_S2_Q048,provisional,"Time, speed and distance",MATH-C0024
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,49,SBI_PO_PRE_2026_08_01_S2_Q049,review,"Time and work with periodic leave",MATH-C0026
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,50,SBI_PO_PRE_2026_08_01_S2_Q050,unresolved,"Age problems",MATH-C0038
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,51,SBI_PO_PRE_2026_08_01_S2_Q051,provisional,"Missing term: alternating differences",DILR-C0009
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,52,SBI_PO_PRE_2026_08_01_S2_Q052,provisional,"Missing term: consecutive products",DILR-C0009
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,53,SBI_PO_PRE_2026_08_01_S2_Q053,provisional,"Missing term: arithmetic differences",DILR-C0009
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,54,SBI_PO_PRE_2026_08_01_S2_Q054,provisional,"Consecutive even numbers",DILR-C0104
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,55,SBI_PO_PRE_2026_08_01_S2_Q055,provisional,"Averages and percentage",DILR-C0104
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,56,SBI_PO_PRE_2026_08_01_S2_Q056,provisional,"Line graph and percentage table",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,57,SBI_PO_PRE_2026_08_01_S2_Q057,provisional,"Line graph and percentage table",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,58,SBI_PO_PRE_2026_08_01_S2_Q058,provisional,"Line graph and percentage table",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,59,SBI_PO_PRE_2026_08_01_S2_Q059,provisional,"Line graph and percentage table",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,60,SBI_PO_PRE_2026_08_01_S2_Q060,provisional,"Line graph and percentage table",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,61,SBI_PO_PRE_2026_08_01_S2_Q061,provisional,"Line graph and percentage table",DILR-C0112
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,62,SBI_PO_PRE_2026_08_01_S2_Q062,provisional,"Grouped bar chart",DILR-C0110
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,63,SBI_PO_PRE_2026_08_01_S2_Q063,provisional,"Grouped bar chart",DILR-C0110
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,64,SBI_PO_PRE_2026_08_01_S2_Q064,provisional,"Grouped bar chart",DILR-C0110
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,65,SBI_PO_PRE_2026_08_01_S2_Q065,provisional,"Grouped bar chart",DILR-C0110
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,66,SBI_PO_PRE_2026_08_01_S2_Q066,provisional,"Grouped bar chart",DILR-C0110
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,67,SBI_PO_PRE_2026_08_01_S2_Q067,provisional,"Grouped bar chart",DILR-C0110
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,68,SBI_PO_PRE_2026_08_01_S2_Q068,provisional,"Discount and marked-price caselet",DILR-C0113
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,69,SBI_PO_PRE_2026_08_01_S2_Q069,provisional,"Discount and marked-price caselet",DILR-C0113
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,70,SBI_PO_PRE_2026_08_01_S2_Q070,provisional,"Discount and marked-price caselet",DILR-C0113
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,71,SBI_PO_PRE_2026_08_01_S2_Q071,unresolved,"Floor-flat and fruit arrangement",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,72,SBI_PO_PRE_2026_08_01_S2_Q072,unresolved,"Floor-flat and fruit arrangement",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,73,SBI_PO_PRE_2026_08_01_S2_Q073,unresolved,"Floor-flat and fruit arrangement",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,74,SBI_PO_PRE_2026_08_01_S2_Q074,unresolved,"Floor-flat and fruit arrangement",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,75,SBI_PO_PRE_2026_08_01_S2_Q075,unresolved,"Floor-flat and fruit arrangement",DILR-C0065
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,76,SBI_PO_PRE_2026_08_01_S2_Q076,provisional,"Box stacking and color assignment",DILR-C0066
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,77,SBI_PO_PRE_2026_08_01_S2_Q077,provisional,"Box stacking and color assignment",DILR-C0066
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,78,SBI_PO_PRE_2026_08_01_S2_Q078,provisional,"Box stacking and color assignment",DILR-C0066
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,79,SBI_PO_PRE_2026_08_01_S2_Q079,provisional,"Box stacking and color assignment",DILR-C0066
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,80,SBI_PO_PRE_2026_08_01_S2_Q080,provisional,"Box stacking and color assignment",DILR-C0066
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,81,SBI_PO_PRE_2026_08_01_S2_Q081,provisional,"Family relationships",DILR-C0080
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,82,SBI_PO_PRE_2026_08_01_S2_Q082,provisional,"Family relationships",DILR-C0080
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,83,SBI_PO_PRE_2026_08_01_S2_Q083,provisional,"Family relationships",DILR-C0080
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,84,SBI_PO_PRE_2026_08_01_S2_Q084,provisional,"Mixed-direction circular seating",DILR-C0062
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,85,SBI_PO_PRE_2026_08_01_S2_Q085,provisional,"Mixed-direction circular seating",DILR-C0062
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,86,SBI_PO_PRE_2026_08_01_S2_Q086,provisional,"Mixed-direction circular seating",DILR-C0062
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,87,SBI_PO_PRE_2026_08_01_S2_Q087,provisional,"Mixed-direction circular seating",DILR-C0062
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,88,SBI_PO_PRE_2026_08_01_S2_Q088,provisional,"Mixed-direction circular seating",DILR-C0062
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,89,SBI_PO_PRE_2026_08_01_S2_Q089,provisional,"Month scheduling",DILR-C0067
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,90,SBI_PO_PRE_2026_08_01_S2_Q090,provisional,"Month scheduling",DILR-C0067
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,91,SBI_PO_PRE_2026_08_01_S2_Q091,provisional,"Month scheduling",DILR-C0067
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,92,SBI_PO_PRE_2026_08_01_S2_Q092,provisional,"Month scheduling",DILR-C0067
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,93,SBI_PO_PRE_2026_08_01_S2_Q093,provisional,"Month scheduling",DILR-C0067
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,94,SBI_PO_PRE_2026_08_01_S2_Q094,review,"Alphabetical pair counting",DILR-C0018
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,95,SBI_PO_PRE_2026_08_01_S2_Q095,unresolved,"Department grouping",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,96,SBI_PO_PRE_2026_08_01_S2_Q096,provisional,"Department grouping",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,97,SBI_PO_PRE_2026_08_01_S2_Q097,provisional,"Department grouping",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,98,SBI_PO_PRE_2026_08_01_S2_Q098,unresolved,"Department grouping",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,99,SBI_PO_PRE_2026_08_01_S2_Q099,provisional,"Department grouping",DILR-C0068
+sbi-po-prelims,SBI_PO_PRE_2026_08_01_S2,100,SBI_PO_PRE_2026_08_01_S2_Q100,provisional,"Digit transformations",DILR-C0047
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,1,UPSC_NDA_2026_I_MATH_A_Q001,provisional,"Sequences and series",MATH-C0101
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,2,UPSC_NDA_2026_I_MATH_A_Q002,provisional,"Sequences and series",MATH-C0101
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,3,UPSC_NDA_2026_I_MATH_A_Q003,provisional,"Complex numbers",MATH-C0096
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,4,UPSC_NDA_2026_I_MATH_A_Q004,provisional,"Complex numbers",MATH-C0096
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,5,UPSC_NDA_2026_I_MATH_A_Q005,review,"Complex numbers",MATH-C0148
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,6,UPSC_NDA_2026_I_MATH_A_Q006,provisional,"Sequences and series",MATH-C0100
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,7,UPSC_NDA_2026_I_MATH_A_Q007,provisional,"Sets",MATH-C0056
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,8,UPSC_NDA_2026_I_MATH_A_Q008,provisional,"Combinatorics",MATH-C0106
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,9,UPSC_NDA_2026_I_MATH_A_Q009,provisional,"Combinatorics",MATH-C0106
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,10,UPSC_NDA_2026_I_MATH_A_Q010,provisional,"Combinatorics",MATH-C0106
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,11,UPSC_NDA_2026_I_MATH_A_Q011,provisional,"Quadratic equations",MATH-C0047
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,12,UPSC_NDA_2026_I_MATH_A_Q012,provisional,"Quadratic equations",MATH-C0047
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,13,UPSC_NDA_2026_I_MATH_A_Q013,provisional,"Logarithms",MATH-C0035
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,14,UPSC_NDA_2026_I_MATH_A_Q014,provisional,"Matrices and determinants",MATH-C0093
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,15,UPSC_NDA_2026_I_MATH_A_Q015,provisional,"Matrices and determinants",MATH-C0093
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,16,UPSC_NDA_2026_I_MATH_A_Q016,provisional,"Matrices and determinants",MATH-C0093
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,17,UPSC_NDA_2026_I_MATH_A_Q017,provisional,"Matrices and determinants",MATH-C0093
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,18,UPSC_NDA_2026_I_MATH_A_Q018,review,"Matrices and determinants",MATH-C0094
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,19,UPSC_NDA_2026_I_MATH_A_Q019,provisional,"Matrices and determinants",MATH-C0093
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,20,UPSC_NDA_2026_I_MATH_A_Q020,provisional,"Matrices and determinants",MATH-C0093
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,21,UPSC_NDA_2026_I_MATH_A_Q021,provisional,"Matrices and determinants",MATH-C0092
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,22,UPSC_NDA_2026_I_MATH_A_Q022,provisional,"Matrices and determinants",MATH-C0092
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,23,UPSC_NDA_2026_I_MATH_A_Q023,review,"Matrices and determinants",MATH-C0093
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,24,UPSC_NDA_2026_I_MATH_A_Q024,provisional,"Sets",MATH-C0159
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,25,UPSC_NDA_2026_I_MATH_A_Q025,provisional,"Sets",MATH-C0056
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,26,UPSC_NDA_2026_I_MATH_A_Q026,unresolved,"Trigonometry",MATH-C0112
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,27,UPSC_NDA_2026_I_MATH_A_Q027,provisional,"Trigonometry",MATH-C0059
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,28,UPSC_NDA_2026_I_MATH_A_Q028,provisional,"Trigonometry",MATH-C0112
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,29,UPSC_NDA_2026_I_MATH_A_Q029,provisional,"Trigonometry",MATH-C0112
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,30,UPSC_NDA_2026_I_MATH_A_Q030,provisional,"Trigonometry",unresolved
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,31,UPSC_NDA_2026_I_MATH_A_Q031,provisional,"Trigonometry",MATH-C0112
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,32,UPSC_NDA_2026_I_MATH_A_Q032,provisional,"Trigonometry",MATH-C0112
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,33,UPSC_NDA_2026_I_MATH_A_Q033,unresolved,"Trigonometry",MATH-C0151
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,34,UPSC_NDA_2026_I_MATH_A_Q034,provisional,"Trigonometry",MATH-C0150
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,35,UPSC_NDA_2026_I_MATH_A_Q035,provisional,"Trigonometry",MATH-C0150
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,36,UPSC_NDA_2026_I_MATH_A_Q036,provisional,"Trigonometry",MATH-C0151
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,37,UPSC_NDA_2026_I_MATH_A_Q037,provisional,"Trigonometry",MATH-C0151
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,38,UPSC_NDA_2026_I_MATH_A_Q038,provisional,"Logarithms",MATH-C0035
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,39,UPSC_NDA_2026_I_MATH_A_Q039,provisional,"Trigonometry",MATH-C0062
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,40,UPSC_NDA_2026_I_MATH_A_Q040,provisional,"Trigonometry",MATH-C0151
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,41,UPSC_NDA_2026_I_MATH_A_Q041,provisional,"Relations and functions",MATH-C0164
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,42,UPSC_NDA_2026_I_MATH_A_Q042,provisional,"Quadratic equations",MATH-C0045
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,43,UPSC_NDA_2026_I_MATH_A_Q043,provisional,"Quadratic equations",MATH-C0045
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,44,UPSC_NDA_2026_I_MATH_A_Q044,provisional,"Combinatorics",MATH-C0105
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,45,UPSC_NDA_2026_I_MATH_A_Q045,provisional,"Sequences and series",MATH-C0100
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,46,UPSC_NDA_2026_I_MATH_A_Q046,provisional,"Binomial theorem",MATH-C0107
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,47,UPSC_NDA_2026_I_MATH_A_Q047,provisional,"Binomial theorem",MATH-C0107
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,48,UPSC_NDA_2026_I_MATH_A_Q048,provisional,"Binomial theorem",MATH-C0107
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,49,UPSC_NDA_2026_I_MATH_A_Q049,provisional,"Binomial theorem",MATH-C0107
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,50,UPSC_NDA_2026_I_MATH_A_Q050,provisional,"Binomial theorem",MATH-C0107
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,51,UPSC_NDA_2026_I_MATH_A_Q051,provisional,"Coordinate geometry",MATH-C0116
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,52,UPSC_NDA_2026_I_MATH_A_Q052,provisional,"Coordinate geometry",MATH-C0115
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,53,UPSC_NDA_2026_I_MATH_A_Q053,provisional,"Three-dimensional geometry",MATH-C0138
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,54,UPSC_NDA_2026_I_MATH_A_Q054,provisional,"Three-dimensional geometry",MATH-C0142
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,55,UPSC_NDA_2026_I_MATH_A_Q055,provisional,"Three-dimensional geometry",MATH-C0144
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,56,UPSC_NDA_2026_I_MATH_A_Q056,provisional,"Three-dimensional geometry",MATH-C0145
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,57,UPSC_NDA_2026_I_MATH_A_Q057,provisional,"Coordinate geometry",MATH-C0114
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,58,UPSC_NDA_2026_I_MATH_A_Q058,provisional,"Coordinate geometry",MATH-C0115
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,59,UPSC_NDA_2026_I_MATH_A_Q059,review,"Coordinate geometry",MATH-C0117
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,60,UPSC_NDA_2026_I_MATH_A_Q060,review,"Coordinate geometry",MATH-C0117
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,61,UPSC_NDA_2026_I_MATH_A_Q061,provisional,"Conic sections",MATH-C0118
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,62,UPSC_NDA_2026_I_MATH_A_Q062,provisional,"Conic sections",MATH-C0118
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,63,UPSC_NDA_2026_I_MATH_A_Q063,provisional,"Three-dimensional geometry",MATH-C0152
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,64,UPSC_NDA_2026_I_MATH_A_Q064,provisional,"Three-dimensional geometry",MATH-C0152
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,65,UPSC_NDA_2026_I_MATH_A_Q065,provisional,"Vectors",MATH-C0139
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,66,UPSC_NDA_2026_I_MATH_A_Q066,provisional,"Vectors",MATH-C0138
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,67,UPSC_NDA_2026_I_MATH_A_Q067,review,"Vectors",MATH-C0140
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,68,UPSC_NDA_2026_I_MATH_A_Q068,provisional,"Vectors",MATH-C0141
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,69,UPSC_NDA_2026_I_MATH_A_Q069,provisional,"Vectors",MATH-C0138
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,70,UPSC_NDA_2026_I_MATH_A_Q070,provisional,"Vectors",MATH-C0138
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,71,UPSC_NDA_2026_I_MATH_A_Q071,provisional,"Calculus",MATH-C0124
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,72,UPSC_NDA_2026_I_MATH_A_Q072,provisional,"Calculus",MATH-C0123
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,73,UPSC_NDA_2026_I_MATH_A_Q073,provisional,"Calculus",MATH-C0123
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,74,UPSC_NDA_2026_I_MATH_A_Q074,provisional,"Calculus",MATH-C0124
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,75,UPSC_NDA_2026_I_MATH_A_Q075,provisional,"Calculus",MATH-C0127
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,76,UPSC_NDA_2026_I_MATH_A_Q076,provisional,"Calculus",MATH-C0126
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,77,UPSC_NDA_2026_I_MATH_A_Q077,provisional,"Calculus",MATH-C0127
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,78,UPSC_NDA_2026_I_MATH_A_Q078,provisional,"Trigonometry",MATH-C0112
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,79,UPSC_NDA_2026_I_MATH_A_Q079,provisional,"Differential equations",MATH-C0155
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,80,UPSC_NDA_2026_I_MATH_A_Q080,provisional,"Relations and functions",unresolved
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,81,UPSC_NDA_2026_I_MATH_A_Q081,review,"Calculus",MATH-C0126
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,82,UPSC_NDA_2026_I_MATH_A_Q082,unresolved,"Calculus",unresolved
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,83,UPSC_NDA_2026_I_MATH_A_Q083,provisional,"Calculus",MATH-C0130
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,84,UPSC_NDA_2026_I_MATH_A_Q084,provisional,"Calculus",MATH-C0130
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,85,UPSC_NDA_2026_I_MATH_A_Q085,review,"Calculus",MATH-C0127
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,86,UPSC_NDA_2026_I_MATH_A_Q086,review,"Calculus",MATH-C0127
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,87,UPSC_NDA_2026_I_MATH_A_Q087,provisional,"Calculus",MATH-C0131
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,88,UPSC_NDA_2026_I_MATH_A_Q088,provisional,"Calculus",MATH-C0131
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,89,UPSC_NDA_2026_I_MATH_A_Q089,provisional,"Coordinate geometry",unresolved
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,90,UPSC_NDA_2026_I_MATH_A_Q090,provisional,"Calculus",MATH-C0131
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,91,UPSC_NDA_2026_I_MATH_A_Q091,provisional,"Calculus",MATH-C0129
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,92,UPSC_NDA_2026_I_MATH_A_Q092,provisional,"Calculus",MATH-C0129
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,93,UPSC_NDA_2026_I_MATH_A_Q093,unresolved,"Calculus",MATH-C0130
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,94,UPSC_NDA_2026_I_MATH_A_Q094,unresolved,"Calculus",MATH-C0130
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,95,UPSC_NDA_2026_I_MATH_A_Q095,provisional,"Calculus",MATH-C0124
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,96,UPSC_NDA_2026_I_MATH_A_Q096,provisional,"Calculus",MATH-C0124
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,97,UPSC_NDA_2026_I_MATH_A_Q097,provisional,"Differential equations",MATH-C0153
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,98,UPSC_NDA_2026_I_MATH_A_Q098,provisional,"Differential equations",MATH-C0132
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,99,UPSC_NDA_2026_I_MATH_A_Q099,provisional,"Calculus",MATH-C0124
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,100,UPSC_NDA_2026_I_MATH_A_Q100,provisional,"Calculus",MATH-C0124
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,101,UPSC_NDA_2026_I_MATH_A_Q101,provisional,"Probability",MATH-C0133
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,102,UPSC_NDA_2026_I_MATH_A_Q102,provisional,"Probability",MATH-C0133
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,103,UPSC_NDA_2026_I_MATH_A_Q103,provisional,"Probability",MATH-C0133
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,104,UPSC_NDA_2026_I_MATH_A_Q104,provisional,"Probability",MATH-C0133
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,105,UPSC_NDA_2026_I_MATH_A_Q105,provisional,"Probability",MATH-C0133
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,106,UPSC_NDA_2026_I_MATH_A_Q106,provisional,"Probability",MATH-C0167
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,107,UPSC_NDA_2026_I_MATH_A_Q107,provisional,"Probability",MATH-C0167
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,108,UPSC_NDA_2026_I_MATH_A_Q108,provisional,"Probability",MATH-C0088
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,109,UPSC_NDA_2026_I_MATH_A_Q109,provisional,"Probability",MATH-C0133
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,110,UPSC_NDA_2026_I_MATH_A_Q110,provisional,"Probability",MATH-C0133
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,111,UPSC_NDA_2026_I_MATH_A_Q111,provisional,"Statistics",MATH-C0157
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,112,UPSC_NDA_2026_I_MATH_A_Q112,provisional,"Statistics",MATH-C0088
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,113,UPSC_NDA_2026_I_MATH_A_Q113,provisional,"Probability",MATH-C0135
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,114,UPSC_NDA_2026_I_MATH_A_Q114,provisional,"Probability",MATH-C0167
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,115,UPSC_NDA_2026_I_MATH_A_Q115,provisional,"Statistics",MATH-C0146
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,116,UPSC_NDA_2026_I_MATH_A_Q116,provisional,"Probability",MATH-C0137
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,117,UPSC_NDA_2026_I_MATH_A_Q117,provisional,"Statistics",MATH-C0146
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,118,UPSC_NDA_2026_I_MATH_A_Q118,review,"Probability",MATH-C0167
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,119,UPSC_NDA_2026_I_MATH_A_Q119,unresolved,"Statistics",MATH-C0166
+upsc-nda-maths,UPSC_NDA_2026_I_MATH_A,120,UPSC_NDA_2026_I_MATH_A_Q120,unresolved,"Statistics",MATH-C0147
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,1,UPSC_NDA_2026_II_MATH_A_Q001,provisional,"Trigonometry",MATH-C0062
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,2,UPSC_NDA_2026_II_MATH_A_Q002,provisional,"Trigonometry",MATH-C0062
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,3,UPSC_NDA_2026_II_MATH_A_Q003,provisional,"Trigonometry",MATH-C0151
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,4,UPSC_NDA_2026_II_MATH_A_Q004,provisional,"Trigonometry",MATH-C0058
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,5,UPSC_NDA_2026_II_MATH_A_Q005,provisional,"Trigonometry",MATH-C0151
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,6,UPSC_NDA_2026_II_MATH_A_Q006,provisional,"Trigonometry",MATH-C0151
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,7,UPSC_NDA_2026_II_MATH_A_Q007,provisional,"Trigonometry",MATH-C0112
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,8,UPSC_NDA_2026_II_MATH_A_Q008,provisional,"Trigonometry",MATH-C0112
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,9,UPSC_NDA_2026_II_MATH_A_Q009,provisional,"Trigonometry",MATH-C0112
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,10,UPSC_NDA_2026_II_MATH_A_Q010,provisional,"Trigonometry",MATH-C0112
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,11,UPSC_NDA_2026_II_MATH_A_Q011,provisional,"Trigonometry",MATH-C0112
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,12,UPSC_NDA_2026_II_MATH_A_Q012,provisional,"Trigonometry",MATH-C0113
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,13,UPSC_NDA_2026_II_MATH_A_Q013,provisional,"Trigonometry",MATH-C0150
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,14,UPSC_NDA_2026_II_MATH_A_Q014,provisional,"Trigonometry",MATH-C0112
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,15,UPSC_NDA_2026_II_MATH_A_Q015,provisional,"Trigonometry",MATH-C0111
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,16,UPSC_NDA_2026_II_MATH_A_Q016,provisional,"Matrices and determinants",MATH-C0094
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,17,UPSC_NDA_2026_II_MATH_A_Q017,provisional,"Matrices and determinants",MATH-C0094
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,18,UPSC_NDA_2026_II_MATH_A_Q018,review,"Matrices and determinants",MATH-C0092
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,19,UPSC_NDA_2026_II_MATH_A_Q019,provisional,"Matrices and determinants",MATH-C0094
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,20,UPSC_NDA_2026_II_MATH_A_Q020,provisional,"Matrices and determinants",MATH-C0093
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,21,UPSC_NDA_2026_II_MATH_A_Q021,provisional,"Matrices and determinants",MATH-C0092
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,22,UPSC_NDA_2026_II_MATH_A_Q022,provisional,"Matrices and determinants",MATH-C0094
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,23,UPSC_NDA_2026_II_MATH_A_Q023,provisional,"Relations and functions",MATH-C0164
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,24,UPSC_NDA_2026_II_MATH_A_Q024,provisional,"Combinatorics",MATH-C0104
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,25,UPSC_NDA_2026_II_MATH_A_Q025,provisional,"Combinatorics",MATH-C0104
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,26,UPSC_NDA_2026_II_MATH_A_Q026,provisional,"Complex numbers",MATH-C0096
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,27,UPSC_NDA_2026_II_MATH_A_Q027,review,"Quadratic equations",MATH-C0047
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,28,UPSC_NDA_2026_II_MATH_A_Q028,provisional,"Quadratic equations",MATH-C0047
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,29,UPSC_NDA_2026_II_MATH_A_Q029,provisional,"Quadratic equations",MATH-C0047
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,30,UPSC_NDA_2026_II_MATH_A_Q030,provisional,"Sequences and series",MATH-C0100
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,31,UPSC_NDA_2026_II_MATH_A_Q031,review,"Sequences and series",MATH-C0149
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,32,UPSC_NDA_2026_II_MATH_A_Q032,review,"Sequences and series",MATH-C0100
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,33,UPSC_NDA_2026_II_MATH_A_Q033,review,"Sequences and series",MATH-C0101
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,34,UPSC_NDA_2026_II_MATH_A_Q034,provisional,"Complex numbers",MATH-C0098
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,35,UPSC_NDA_2026_II_MATH_A_Q035,provisional,"Complex numbers",MATH-C0096
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,36,UPSC_NDA_2026_II_MATH_A_Q036,provisional,"Complex numbers",MATH-C0097
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,37,UPSC_NDA_2026_II_MATH_A_Q037,provisional,"Matrices and determinants",MATH-C0093
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,38,UPSC_NDA_2026_II_MATH_A_Q038,provisional,"Matrices and determinants",MATH-C0093
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,39,UPSC_NDA_2026_II_MATH_A_Q039,review,"Matrices and determinants",MATH-C0095
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,40,UPSC_NDA_2026_II_MATH_A_Q040,provisional,"Matrices and determinants",MATH-C0093
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,41,UPSC_NDA_2026_II_MATH_A_Q041,provisional,"Number systems",MATH-C0158
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,42,UPSC_NDA_2026_II_MATH_A_Q042,provisional,"Binomial theorem",MATH-C0108
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,43,UPSC_NDA_2026_II_MATH_A_Q043,provisional,"Binomial theorem",MATH-C0108
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,44,UPSC_NDA_2026_II_MATH_A_Q044,provisional,"Relations and functions",MATH-C0119
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,45,UPSC_NDA_2026_II_MATH_A_Q045,provisional,"Complex numbers",MATH-C0098
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,46,UPSC_NDA_2026_II_MATH_A_Q046,provisional,"Sets",MATH-C0055
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,47,UPSC_NDA_2026_II_MATH_A_Q047,provisional,"Sets",MATH-C0056
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,48,UPSC_NDA_2026_II_MATH_A_Q048,provisional,"Sets",MATH-C0169
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,49,UPSC_NDA_2026_II_MATH_A_Q049,provisional,"Relations and functions",MATH-C0119
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,50,UPSC_NDA_2026_II_MATH_A_Q050,provisional,"Linear inequalities",MATH-C0053
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,51,UPSC_NDA_2026_II_MATH_A_Q051,provisional,"Coordinate geometry",MATH-C0117
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,52,UPSC_NDA_2026_II_MATH_A_Q052,provisional,"Coordinate geometry",MATH-C0115
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,53,UPSC_NDA_2026_II_MATH_A_Q053,provisional,"Conic sections",MATH-C0118
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,54,UPSC_NDA_2026_II_MATH_A_Q054,provisional,"Coordinate geometry",MATH-C0116
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,55,UPSC_NDA_2026_II_MATH_A_Q055,provisional,"Coordinate geometry",MATH-C0116
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,56,UPSC_NDA_2026_II_MATH_A_Q056,provisional,"Coordinate geometry",MATH-C0115
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,57,UPSC_NDA_2026_II_MATH_A_Q057,provisional,"Coordinate geometry",MATH-C0114
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,58,UPSC_NDA_2026_II_MATH_A_Q058,provisional,"Coordinate geometry",MATH-C0114
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,59,UPSC_NDA_2026_II_MATH_A_Q059,review,"Coordinate geometry",unresolved
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,60,UPSC_NDA_2026_II_MATH_A_Q060,provisional,"Conic sections",MATH-C0118
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,61,UPSC_NDA_2026_II_MATH_A_Q061,provisional,"Three-dimensional geometry",MATH-C0142
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,62,UPSC_NDA_2026_II_MATH_A_Q062,provisional,"Three-dimensional geometry",MATH-C0142
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,63,UPSC_NDA_2026_II_MATH_A_Q063,provisional,"Vectors",MATH-C0140
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,64,UPSC_NDA_2026_II_MATH_A_Q064,provisional,"Three-dimensional geometry",MATH-C0144
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,65,UPSC_NDA_2026_II_MATH_A_Q065,provisional,"Three-dimensional geometry",MATH-C0144
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,66,UPSC_NDA_2026_II_MATH_A_Q066,provisional,"Vectors",MATH-C0141
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,67,UPSC_NDA_2026_II_MATH_A_Q067,provisional,"Vectors",MATH-C0139
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,68,UPSC_NDA_2026_II_MATH_A_Q068,provisional,"Vectors",MATH-C0139
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,69,UPSC_NDA_2026_II_MATH_A_Q069,provisional,"Vectors",MATH-C0140
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,70,UPSC_NDA_2026_II_MATH_A_Q070,review,"Vectors",MATH-C0140
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,71,UPSC_NDA_2026_II_MATH_A_Q071,provisional,"Calculus",MATH-C0128
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,72,UPSC_NDA_2026_II_MATH_A_Q072,review,"Calculus",MATH-C0130
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,73,UPSC_NDA_2026_II_MATH_A_Q073,provisional,"Calculus",MATH-C0128
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,74,UPSC_NDA_2026_II_MATH_A_Q074,provisional,"Calculus",MATH-C0126
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,75,UPSC_NDA_2026_II_MATH_A_Q075,review,"Calculus",MATH-C0130
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,76,UPSC_NDA_2026_II_MATH_A_Q076,provisional,"Calculus",MATH-C0131
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,77,UPSC_NDA_2026_II_MATH_A_Q077,provisional,"Calculus",MATH-C0131
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,78,UPSC_NDA_2026_II_MATH_A_Q078,provisional,"Differential equations",MATH-C0132
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,79,UPSC_NDA_2026_II_MATH_A_Q079,provisional,"Differential equations",MATH-C0154
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,80,UPSC_NDA_2026_II_MATH_A_Q080,provisional,"Differential equations",MATH-C0154
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,81,UPSC_NDA_2026_II_MATH_A_Q081,provisional,"Logarithms",MATH-C0035
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,82,UPSC_NDA_2026_II_MATH_A_Q082,provisional,"Calculus",MATH-C0123
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,83,UPSC_NDA_2026_II_MATH_A_Q083,provisional,"Calculus",MATH-C0123
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,84,UPSC_NDA_2026_II_MATH_A_Q084,provisional,"Calculus",MATH-C0123
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,85,UPSC_NDA_2026_II_MATH_A_Q085,provisional,"Calculus",MATH-C0124
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,86,UPSC_NDA_2026_II_MATH_A_Q086,provisional,"Calculus",MATH-C0124
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,87,UPSC_NDA_2026_II_MATH_A_Q087,provisional,"Calculus",MATH-C0123
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,88,UPSC_NDA_2026_II_MATH_A_Q088,provisional,"Calculus",MATH-C0123
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,89,UPSC_NDA_2026_II_MATH_A_Q089,provisional,"Relations and functions",unresolved
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,90,UPSC_NDA_2026_II_MATH_A_Q090,provisional,"Relations and functions",MATH-C0122
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,91,UPSC_NDA_2026_II_MATH_A_Q091,provisional,"Calculus",MATH-C0125
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,92,UPSC_NDA_2026_II_MATH_A_Q092,provisional,"Calculus",MATH-C0124
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,93,UPSC_NDA_2026_II_MATH_A_Q093,provisional,"Calculus",MATH-C0124
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,94,UPSC_NDA_2026_II_MATH_A_Q094,provisional,"Calculus",MATH-C0125
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,95,UPSC_NDA_2026_II_MATH_A_Q095,provisional,"Calculus",MATH-C0127
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,96,UPSC_NDA_2026_II_MATH_A_Q096,provisional,"Calculus",MATH-C0127
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,97,UPSC_NDA_2026_II_MATH_A_Q097,provisional,"Calculus",MATH-C0127
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,98,UPSC_NDA_2026_II_MATH_A_Q098,provisional,"Differential equations",MATH-C0132
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,99,UPSC_NDA_2026_II_MATH_A_Q099,provisional,"Relations and functions",MATH-C0121
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,100,UPSC_NDA_2026_II_MATH_A_Q100,provisional,"Combinatorics",MATH-C0104
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,101,UPSC_NDA_2026_II_MATH_A_Q101,provisional,"Statistics",MATH-C0146
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,102,UPSC_NDA_2026_II_MATH_A_Q102,provisional,"Statistics",MATH-C0146
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,103,UPSC_NDA_2026_II_MATH_A_Q103,provisional,"Probability",MATH-C0137
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,104,UPSC_NDA_2026_II_MATH_A_Q104,provisional,"Statistics",MATH-C0157
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,105,UPSC_NDA_2026_II_MATH_A_Q105,provisional,"Probability",MATH-C0133
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,106,UPSC_NDA_2026_II_MATH_A_Q106,unresolved,"Probability",MATH-C0167
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,107,UPSC_NDA_2026_II_MATH_A_Q107,provisional,"Probability",MATH-C0134
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,108,UPSC_NDA_2026_II_MATH_A_Q108,provisional,"Statistics",MATH-C0157
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,109,UPSC_NDA_2026_II_MATH_A_Q109,provisional,"Probability",MATH-C0134
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,110,UPSC_NDA_2026_II_MATH_A_Q110,provisional,"Statistics",MATH-C0146
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,111,UPSC_NDA_2026_II_MATH_A_Q111,provisional,"Probability",MATH-C0133
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,112,UPSC_NDA_2026_II_MATH_A_Q112,provisional,"Probability",MATH-C0167
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,113,UPSC_NDA_2026_II_MATH_A_Q113,review,"Probability",MATH-C0134
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,114,UPSC_NDA_2026_II_MATH_A_Q114,provisional,"Probability",MATH-C0134
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,115,UPSC_NDA_2026_II_MATH_A_Q115,provisional,"Probability",MATH-C0167
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,116,UPSC_NDA_2026_II_MATH_A_Q116,provisional,"Probability",MATH-C0088
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,117,UPSC_NDA_2026_II_MATH_A_Q117,provisional,"Probability",MATH-C0088
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,118,UPSC_NDA_2026_II_MATH_A_Q118,provisional,"Probability",MATH-C0133
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,119,UPSC_NDA_2026_II_MATH_A_Q119,provisional,"Probability",MATH-C0133
+upsc-nda-maths,UPSC_NDA_2026_II_MATH_A,120,UPSC_NDA_2026_II_MATH_A_Q120,provisional,"Probability",MATH-C0133

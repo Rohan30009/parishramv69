@@ -1,0 +1,19 @@
+{
+ "paperId": "upsc-cse-2024-gs1-a",
+ "authority": "UPSC",
+ "exam": "CSE",
+ "year": 2024,
+ "paper": "General Studies Paper I",
+ "series": "A",
+ "durationSec": 7200,
+ "totalQuestions": 100,
+ "maximumMarks": 200,
+ "positiveMarks": 2,
+ "negativeMarks": 0.6666666666666666,
+ "source": "UPSC-prelims-2024-GS-Paper-1-Question-paper-PDF-set-a.pdf",
+ "session": null,
+ "key": {
+  "ownerVerified": false,
+  "source": "AnsKey-CivilServicesPExam-2024-GeneralStudies-I-210525.pdf"
+ }
+}

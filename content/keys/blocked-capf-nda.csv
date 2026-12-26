@@ -1,0 +1,113 @@
+id,exam,question_no,answer,answer_status,reason
+capf-2015-q3,CAPF 2015,3,C,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2015-q9,CAPF 2015,9,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+capf-2015-q14,CAPF 2015,14,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+capf-2015-q19,CAPF 2015,19,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+capf-2015-q36,CAPF 2015,36,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+capf-2015-q38,CAPF 2015,38,X,unverified,No key answer has been matched to this question.
+capf-2015-q67,CAPF 2015,67,D,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2015-q68,CAPF 2015,68,X,unverified,No key answer has been matched to this question.
+capf-2015-q70,CAPF 2015,70,A,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2015-q71,CAPF 2015,71,D,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+capf-2015-q72,CAPF 2015,72,B,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2015-q73,CAPF 2015,73,C,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2015-q77,CAPF 2015,77,C,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+capf-2015-q79,CAPF 2015,79,A,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2015-q93,CAPF 2015,93,X,unverified,No key answer has been matched to this question.
+capf-2015-q97,CAPF 2015,97,X,unverified,No key answer has been matched to this question.
+capf-2015-q99,CAPF 2015,99,B,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2015-q109,CAPF 2015,109,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+capf-2015-q116,CAPF 2015,116,B,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2015-q118,CAPF 2015,118,X,unverified,No key answer has been matched to this question.
+capf-2015-q122,CAPF 2015,122,X,unverified,No key answer has been matched to this question.
+capf-2016-q5,CAPF 2016,5,C,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+capf-2016-q9,CAPF 2016,9,X,unverified,No key answer has been matched to this question.
+capf-2016-q19,CAPF 2016,19,X,unverified,No key answer has been matched to this question.
+capf-2016-q30,CAPF 2016,30,D,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+capf-2016-q46,CAPF 2016,46,X,unverified,No key answer has been matched to this question.
+capf-2016-q53,CAPF 2016,53,X,unverified,No key answer has been matched to this question.
+capf-2016-q58,CAPF 2016,58,X,unverified,No key answer has been matched to this question.
+capf-2016-q60,CAPF 2016,60,X,unverified,No key answer has been matched to this question.
+capf-2016-q92,CAPF 2016,92,X,dropped,UPSC dropped this question from the paper.
+capf-2016-q98,CAPF 2016,98,X,unverified,No key answer has been matched to this question.
+capf-2016-q101,CAPF 2016,101,X,unverified,No key answer has been matched to this question.
+capf-2016-q104,CAPF 2016,104,X,unverified,No key answer has been matched to this question.
+capf-2016-q109,CAPF 2016,109,X,unverified,No key answer has been matched to this question.
+capf-2017-q17,CAPF 2017,17,X,unverified,No key answer has been matched to this question.
+capf-2017-q25,CAPF 2017,25,X,dropped,UPSC dropped this question from the paper.
+capf-2017-q39,CAPF 2017,39,X,unverified,No key answer has been matched to this question.
+capf-2017-q48,CAPF 2017,48,X,unverified,No key answer has been matched to this question.
+capf-2017-q55,CAPF 2017,55,X,unverified,No key answer has been matched to this question.
+capf-2017-q72,CAPF 2017,72,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+capf-2017-q84,CAPF 2017,84,X,unverified,No key answer has been matched to this question.
+capf-2017-q110,CAPF 2017,110,D,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2017-q111,CAPF 2017,111,B,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2017-q112,CAPF 2017,112,D,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2017-q116,CAPF 2017,116,B,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2017-q117,CAPF 2017,117,X,unverified,No key answer has been matched to this question.
+capf-2018-q30,CAPF 2018,30,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+capf-2018-q58,CAPF 2018,58,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+capf-2018-q70,CAPF 2018,70,A,official_verified,"UPSC's key says A (36th Amendment, 1975), but Sikkim became an Associate State through the 35th Amendment, 1974 (option C). Needs an owner decision."
+capf-2018-q83,CAPF 2018,83,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+capf-2018-q92,CAPF 2018,92,X,dropped,UPSC dropped this question from the paper.
+capf-2018-q124,CAPF 2018,124,X,dropped,UPSC dropped this question from the paper.
+capf-2022-q40,CAPF 2022,40,X,dropped,UPSC dropped this question from the paper.
+capf-2023-q25,CAPF 2023,25,X,unverified,No key answer has been matched to this question.
+capf-2023-q30,CAPF 2023,30,X,unverified,No key answer has been matched to this question.
+capf-2023-q38,CAPF 2023,38,X,unverified,No key answer has been matched to this question.
+capf-2023-q53,CAPF 2023,53,X,unverified,No key answer has been matched to this question.
+capf-2023-q55,CAPF 2023,55,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+capf-2023-q72,CAPF 2023,72,X,unverified,No key answer has been matched to this question.
+capf-2023-q79,CAPF 2023,79,A,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+capf-2023-q86,CAPF 2023,86,X,unverified,No key answer has been matched to this question.
+capf-2023-q93,CAPF 2023,93,X,unverified,No key answer has been matched to this question.
+capf-2023-q102,CAPF 2023,102,X,dropped,UPSC dropped this question from the paper.
+capf-2023-q111,CAPF 2023,111,X,dropped,UPSC dropped this question from the paper.
+capf-2023-q113,CAPF 2023,113,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+capf-2023-q120,CAPF 2023,120,X,unverified,No key answer has been matched to this question.
+capf-2023-q123,CAPF 2023,123,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+capf-2025-q98,CAPF 2025,98,X,dropped,UPSC dropped this question from the paper.
+capf-2025-q119,CAPF 2025,119,X,unverified,"Two printed questions were joined during scanning, so the text and options do not belong together."
+nda-2022-1-gat-q108,NDA 2022-I GAT,108,A,verified,The stored text needs checking against the printed paper.
+nda-2022-2-gat-q110,NDA 2022-II GAT,110,B,unverified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2023-1-gat-q58,NDA 2023-I GAT,58,B,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2023-1-gat-q66,NDA 2023-I GAT,66,B,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2023-1-gat-q82,NDA 2023-I GAT,82,A,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2023-1-gat-q87,NDA 2023-I GAT,87,C,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2023-1-gat-q93,NDA 2023-I GAT,93,D,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2023-1-gat-q96,NDA 2023-I GAT,96,B,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2023-1-gat-q128,NDA 2023-I GAT,128,C,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+nda-2023-1-gat-q132,NDA 2023-I GAT,132,A,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2023-1-gat-q134,NDA 2023-I GAT,134,D,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2024-1-gat-q51,NDA 2024-I GAT,51,B,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+nda-2024-1-gat-q52,NDA 2024-I GAT,52,C,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+nda-2024-1-gat-q74,NDA 2024-I GAT,74,A,unverified,The stored text needs checking against the printed paper.
+nda-2024-1-gat-q76,NDA 2024-I GAT,76,C,unverified,The stored text needs checking against the printed paper.
+nda-2024-1-gat-q79,NDA 2024-I GAT,79,D,unverified,The stored text needs checking against the printed paper.
+nda-2024-1-gat-q82,NDA 2024-I GAT,82,B,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2024-1-gat-q101,NDA 2024-I GAT,101,X,dropped,UPSC dropped this question from the paper.
+nda-2024-1-gat-q112,NDA 2024-I GAT,112,D,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2024-1-gat-q126,NDA 2024-I GAT,126,A,official_verified,"Needs a table, figure or statement that is missing from the scanned text."
+nda-2024-1-gat-q130,NDA 2024-I GAT,130,C,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2024-1-gat-q146,NDA 2024-I GAT,146,C,unverified,The stored text needs checking against the printed paper.
+nda-2024-2-gat-q63,NDA 2024-II GAT,63,C,unverified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2024-2-gat-q72,NDA 2024-II GAT,72,B,unverified,"Needs a table, figure or statement that is missing from the scanned text."
+nda-2024-2-gat-q123,NDA 2024-II GAT,123,X,unverified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-1-gat-q114,NDA 2025-I GAT,114,D,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q51,NDA 2025-II GAT,51,D,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q53,NDA 2025-II GAT,53,C,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q55,NDA 2025-II GAT,55,B,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q60,NDA 2025-II GAT,60,B,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q61,NDA 2025-II GAT,61,C,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q66,NDA 2025-II GAT,66,A,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q78,NDA 2025-II GAT,78,X,unverified,No key answer has been matched to this question.
+nda-2025-2-gat-q85,NDA 2025-II GAT,85,X,dropped,UPSC dropped this question from the paper.
+nda-2025-2-gat-q91,NDA 2025-II GAT,91,D,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q104,NDA 2025-II GAT,104,B,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q112,NDA 2025-II GAT,112,B,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q113,NDA 2025-II GAT,113,D,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q116,NDA 2025-II GAT,116,C,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q117,NDA 2025-II GAT,117,X,unverified,No key answer has been matched to this question.
+nda-2025-2-gat-q123,NDA 2025-II GAT,123,B,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q129,NDA 2025-II GAT,129,D,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.
+nda-2025-2-gat-q136,NDA 2025-II GAT,136,A,official_verified,Text from a neighbouring question or a scanning error has corrupted the wording or options.

@@ -1,0 +1,43 @@
+{
+  "name": "parishram",
+  "version": "6.69.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.cjs",
+    "test:db": "node --test --test-concurrency=1 tests/db/*.test.cjs",
+    "release": "node tools/release/freeze.cjs",
+    "test:browser": "node --test tests/browser/*.test.cjs",
+    "test:engines": "node tools/test-engines.cjs",
+    "content": "node tools/content/convert/index.cjs",
+    "packs": "node tools/content/packs/index.cjs",
+    "audit:mocks": "node tools/content/audit/mocks.cjs",
+    "paper": "node tools/content/ingest/cli.cjs",
+    "check": "npm run typecheck && npm test && npm run build && npm run test:browser"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "axe-core": "4.14.1",
+    "playwright": "^1.63.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "3.4.17",
+    "typescript": "^5.8.3",
+    "vite": "^8.0.0"
+  },
+  "dependencies": {
+    "@fontsource/inter": "5.3.2",
+    "@fontsource/noto-serif-bengali": "^5.3.1",
+    "chart.js": "4.4.1",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

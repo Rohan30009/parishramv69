@@ -1,0 +1,10 @@
+{
+  "description": "Synthetic representative legacy storage fixture; not actual student data",
+  "entries": {
+    "apsc_mains_master_tracker_v1": "{\"GS1\":{\"completed\":true,\"notes\":\"sample\"}}",
+    "apsc_pre_quiz_attempts_v2": "{\"synthetic-question-1\":{\"answer\":\"B\",\"attempts\":2}}",
+    "apsc_mock_history_v1": "[{\"id\":\"synthetic-mock-1\",\"score\":4}]",
+    "sukapha_flashcards_v1": "{\"synthetic-card-1\":{\"repetitions\":3}}",
+    "sukapha_prelims_order_v1": "[\"synthetic-question-1\",\"synthetic-question-2\"]"
+  }
+}

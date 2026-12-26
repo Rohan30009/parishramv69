@@ -1,0 +1,802 @@
+[
+ {
+  "number": 1,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1306",
+  "textScore": 0.884,
+  "textAgrees": true
+ },
+ {
+  "number": 2,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1307",
+  "textScore": 0.784,
+  "textAgrees": true
+ },
+ {
+  "number": 3,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1281",
+  "textScore": 0.576,
+  "textAgrees": false
+ },
+ {
+  "number": 4,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1356",
+  "textScore": 0.603,
+  "textAgrees": true
+ },
+ {
+  "number": 5,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1386",
+  "textScore": 0.381,
+  "textAgrees": false
+ },
+ {
+  "number": 6,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1445",
+  "textScore": 0.868,
+  "textAgrees": true
+ },
+ {
+  "number": 7,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1282",
+  "textScore": 0.909,
+  "textAgrees": true
+ },
+ {
+  "number": 8,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1511",
+  "textScore": 0.931,
+  "textAgrees": true
+ },
+ {
+  "number": 9,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1446",
+  "textScore": 0.923,
+  "textAgrees": true
+ },
+ {
+  "number": 10,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1283",
+  "textScore": 0.889,
+  "textAgrees": true
+ },
+ {
+  "number": 11,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-410",
+  "textScore": 0.794,
+  "textAgrees": true
+ },
+ {
+  "number": 12,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1303",
+  "textScore": 0.883,
+  "textAgrees": true
+ },
+ {
+  "number": 13,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1308",
+  "textScore": 0.946,
+  "textAgrees": true
+ },
+ {
+  "number": 14,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1304",
+  "textScore": 0.649,
+  "textAgrees": true
+ },
+ {
+  "number": 15,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1305",
+  "textScore": 0.521,
+  "textAgrees": false
+ },
+ {
+  "number": 16,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1628",
+  "textScore": 0.591,
+  "textAgrees": false
+ },
+ {
+  "number": 17,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1689",
+  "textScore": 0.876,
+  "textAgrees": true
+ },
+ {
+  "number": 18,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1857",
+  "textScore": 0.906,
+  "textAgrees": true
+ },
+ {
+  "number": 19,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1978",
+  "textScore": 0.778,
+  "textAgrees": true
+ },
+ {
+  "number": 20,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1859",
+  "textScore": 0.764,
+  "textAgrees": true
+ },
+ {
+  "number": 21,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1855",
+  "textScore": 0.329,
+  "textAgrees": false
+ },
+ {
+  "number": 22,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1733",
+  "textScore": 0.941,
+  "textAgrees": true
+ },
+ {
+  "number": 23,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1860",
+  "textScore": 0.877,
+  "textAgrees": true
+ },
+ {
+  "number": 24,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2335",
+  "textScore": 0.919,
+  "textAgrees": true
+ },
+ {
+  "number": 25,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1858",
+  "textScore": 0.402,
+  "textAgrees": false
+ },
+ {
+  "number": 26,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2334",
+  "textScore": 0.701,
+  "textAgrees": true
+ },
+ {
+  "number": 27,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2185",
+  "textScore": 0.548,
+  "textAgrees": false
+ },
+ {
+  "number": 28,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1854",
+  "textScore": 0.7,
+  "textAgrees": true
+ },
+ {
+  "number": 29,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1856",
+  "textScore": 0.632,
+  "textAgrees": true
+ },
+ {
+  "number": 30,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-cse-2024-gs1-a-q030",
+  "textScore": 0.538,
+  "textAgrees": false
+ },
+ {
+  "number": 31,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2082",
+  "textScore": 0.741,
+  "textAgrees": true
+ },
+ {
+  "number": 32,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2037",
+  "textScore": 0.841,
+  "textAgrees": true
+ },
+ {
+  "number": 33,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1977",
+  "textScore": 0.913,
+  "textAgrees": true
+ },
+ {
+  "number": 34,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2063",
+  "textScore": 0.959,
+  "textAgrees": true
+ },
+ {
+  "number": 35,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2201",
+  "textScore": 0.578,
+  "textAgrees": false
+ },
+ {
+  "number": 36,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2093",
+  "textScore": 0.638,
+  "textAgrees": true
+ },
+ {
+  "number": 37,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1665",
+  "textScore": 1,
+  "textAgrees": true
+ },
+ {
+  "number": 38,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1666",
+  "textScore": 0.875,
+  "textAgrees": true
+ },
+ {
+  "number": 39,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2094",
+  "textScore": 1,
+  "textAgrees": true
+ },
+ {
+  "number": 40,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-497",
+  "textScore": 0.405,
+  "textAgrees": false
+ },
+ {
+  "number": 41,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-648",
+  "textScore": 0.718,
+  "textAgrees": true
+ },
+ {
+  "number": 42,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-500",
+  "textScore": 0.727,
+  "textAgrees": true
+ },
+ {
+  "number": 43,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-498",
+  "textScore": 0.566,
+  "textAgrees": false
+ },
+ {
+  "number": 44,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-499",
+  "textScore": 0.828,
+  "textAgrees": true
+ },
+ {
+  "number": 45,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-462",
+  "textScore": 0.955,
+  "textAgrees": true
+ },
+ {
+  "number": 46,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1667",
+  "textScore": 0.59,
+  "textAgrees": false
+ },
+ {
+  "number": 47,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-371",
+  "textScore": 0.737,
+  "textAgrees": true
+ },
+ {
+  "number": 48,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2212",
+  "textScore": 0.894,
+  "textAgrees": true
+ },
+ {
+  "number": 49,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-554",
+  "textScore": 0.725,
+  "textAgrees": true
+ },
+ {
+  "number": 50,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-444",
+  "textScore": 0.667,
+  "textAgrees": true
+ },
+ {
+  "number": 51,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-cse-2024-gs1-a-q051",
+  "textScore": 0.991,
+  "textAgrees": true
+ },
+ {
+  "number": 52,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-555",
+  "textScore": 0.957,
+  "textAgrees": true
+ },
+ {
+  "number": 53,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-556",
+  "textScore": 0.87,
+  "textAgrees": true
+ },
+ {
+  "number": 54,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1129",
+  "textScore": 0.559,
+  "textAgrees": false
+ },
+ {
+  "number": 55,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1261",
+  "textScore": 0.529,
+  "textAgrees": false
+ },
+ {
+  "number": 56,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-737",
+  "textScore": 0.939,
+  "textAgrees": true
+ },
+ {
+  "number": 57,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-868",
+  "textScore": 0.756,
+  "textAgrees": true
+ },
+ {
+  "number": 58,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1198",
+  "textScore": 0.929,
+  "textAgrees": true
+ },
+ {
+  "number": 59,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2333",
+  "textScore": 0.861,
+  "textAgrees": true
+ },
+ {
+  "number": 60,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1269",
+  "textScore": 0.776,
+  "textAgrees": true
+ },
+ {
+  "number": 61,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1",
+  "textScore": 0.816,
+  "textAgrees": true
+ },
+ {
+  "number": 62,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-838",
+  "textScore": 0.643,
+  "textAgrees": true
+ },
+ {
+  "number": 63,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1196",
+  "textScore": 0.348,
+  "textAgrees": false
+ },
+ {
+  "number": 64,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1197",
+  "textScore": 0.446,
+  "textAgrees": false
+ },
+ {
+  "number": 65,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1165",
+  "textScore": 0.761,
+  "textAgrees": true
+ },
+ {
+  "number": 66,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-76",
+  "textScore": 0.583,
+  "textAgrees": false
+ },
+ {
+  "number": 67,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2446",
+  "textScore": 0.636,
+  "textAgrees": true
+ },
+ {
+  "number": 68,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-141",
+  "textScore": 0.651,
+  "textAgrees": true
+ },
+ {
+  "number": 69,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2193",
+  "textScore": 0.346,
+  "textAgrees": false
+ },
+ {
+  "number": 70,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-237",
+  "textScore": 0.378,
+  "textAgrees": false
+ },
+ {
+  "number": 71,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-272",
+  "textScore": 0.367,
+  "textAgrees": false
+ },
+ {
+  "number": 72,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-91",
+  "textScore": 0.394,
+  "textAgrees": false
+ },
+ {
+  "number": 73,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-990",
+  "textScore": 0.661,
+  "textAgrees": true
+ },
+ {
+  "number": 74,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-352",
+  "textScore": 0.487,
+  "textAgrees": false
+ },
+ {
+  "number": 75,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-240",
+  "textScore": 1,
+  "textAgrees": true
+ },
+ {
+  "number": 76,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-29",
+  "textScore": 0.432,
+  "textAgrees": false
+ },
+ {
+  "number": 77,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2194",
+  "textScore": 0.685,
+  "textAgrees": true
+ },
+ {
+  "number": 78,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2445",
+  "textScore": 0.406,
+  "textAgrees": false
+ },
+ {
+  "number": 79,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1514",
+  "textScore": 0.274,
+  "textAgrees": false
+ },
+ {
+  "number": 80,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-136",
+  "textScore": 0.644,
+  "textAgrees": true
+ },
+ {
+  "number": 81,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-142",
+  "textScore": 0.87,
+  "textAgrees": true
+ },
+ {
+  "number": 82,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2192",
+  "textScore": 0.459,
+  "textAgrees": false
+ },
+ {
+  "number": 83,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-191",
+  "textScore": 0.355,
+  "textAgrees": false
+ },
+ {
+  "number": 84,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-262",
+  "textScore": 0.515,
+  "textAgrees": false
+ },
+ {
+  "number": 85,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-137",
+  "textScore": 0.46,
+  "textAgrees": false
+ },
+ {
+  "number": 86,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2444",
+  "textScore": 0.913,
+  "textAgrees": true
+ },
+ {
+  "number": 87,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1510",
+  "textScore": 0.76,
+  "textAgrees": true
+ },
+ {
+  "number": 88,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1508",
+  "textScore": 0.676,
+  "textAgrees": true
+ },
+ {
+  "number": 89,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1509",
+  "textScore": 0.612,
+  "textAgrees": true
+ },
+ {
+  "number": 90,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1704",
+  "textScore": 0.404,
+  "textAgrees": false
+ },
+ {
+  "number": 91,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1512",
+  "textScore": 0.867,
+  "textAgrees": true
+ },
+ {
+  "number": 92,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-477",
+  "textScore": 0.708,
+  "textAgrees": true
+ },
+ {
+  "number": 93,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-138",
+  "textScore": 0.594,
+  "textAgrees": false
+ },
+ {
+  "number": 94,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-139",
+  "textScore": 0.65,
+  "textAgrees": true
+ },
+ {
+  "number": 95,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-140",
+  "textScore": 0.846,
+  "textAgrees": true
+ },
+ {
+  "number": 96,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-2332",
+  "textScore": 0.62,
+  "textAgrees": true
+ },
+ {
+  "number": 97,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-1513",
+  "textScore": 0.63,
+  "textAgrees": true
+ },
+ {
+  "number": 98,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-309",
+  "textScore": 0.59,
+  "textAgrees": false
+ },
+ {
+  "number": 99,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-310",
+  "textScore": 0.734,
+  "textAgrees": true
+ },
+ {
+  "number": 100,
+  "status": "linked",
+  "how": "same paper and position",
+  "questionId": "upsc-pre-308",
+  "textScore": 0.955,
+  "textAgrees": true
+ }
+]
